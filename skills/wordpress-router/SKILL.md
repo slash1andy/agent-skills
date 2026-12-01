@@ -30,6 +30,7 @@ Use this skill at the start of most WordPress tasks to:
    - any version hints.
 3. Route to domain workflows based on user intent + repo kind:
    - For the decision tree, read: `skills/wordpress-router/references/decision-tree.md`.
+   - Route plugin lifecycle, admin, and core hooks to `wp-plugin-development`. If the task changes WooCommerce-specific behavior, use a WooCommerce extension skill as a companion when one is installed. Core WordPress work does not require the companion.
 4. Apply guardrails before making changes:
    - Confirm any version constraints if unclear.
    - Prefer the repo’s existing tooling and conventions for builds/tests.
